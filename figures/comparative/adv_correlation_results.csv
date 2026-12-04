@@ -1,0 +1,7 @@
+pair,dataset,pearson_r,pearson_p,spearman_rho,spearman_p
+energy–loudness,Real,0.6767293408169625,0.0,0.6560940921685563,0.0
+energy–loudness,Synthetic,0.6691021721244202,0.0,0.6561037994897418,0.0
+danceability–valence,Real,0.3305381377522247,0.0,0.3307534131524419,0.0
+danceability–valence,Synthetic,0.3275264222152157,0.0,0.3152311604691271,0.0
+acousticness–energy,Real,-0.539732195242677,0.0,-0.4912007592057698,0.0
+acousticness–energy,Synthetic,-0.5187386696746025,0.0,-0.5144031239071042,0.0

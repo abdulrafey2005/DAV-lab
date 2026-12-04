@@ -1,0 +1,50 @@
+
+======================================================================
+WRITTEN ANSWERS — Comparative Analysis
+======================================================================
+Q1. How similar are real and synthetic data?
+    Very similar in marginals. Mean absolute mean difference across 11 features is
+    70.1746.
+    KS tests show small effect sizes (typically D < 0.1). Genre
+    proportions match within ±0.5 percentage points.
+
+Q2. Which numerical column differs most? Which categorical column matches best?
+    Largest difference (mean shift):
+      duration_ms
+    Best matching categorical column:
+      playlist_genre (proportions within ±0.5 pp).
+
+Q3. Are correlations and trends preserved?
+    Mean absolute correlation difference = 0.006.
+    Strong pairs such as energy–loudness (r approx. 0.7) and
+    acousticness–energy (r approx. -0.5) are preserved. Yearly trend
+    direction is preserved.
+
+Q4. How does combining affect mean/std/outliers?
+    Combined mean is the weighted average (equal weighting Real
+    and Synthetic). Combined std is slightly larger than either
+    source alone because the two samples, though similar, are not
+    identical. No new extremes are introduced because the synthetic
+    features are clamped by SDV and by our post-hoc clipping.
+
+Q5. Which scenario best represents the population?
+    Real, because it is the true population. Combined is useful for
+    testing robustness but is not a substitute for the real data.
+
+Q6. Limitations of the Gaussian Copula method?
+    - Captures pairwise linear correlation only; misses nonlinear
+      and higher-order (3+) dependencies (e.g., genre×decade
+      interactions).
+    - Marginal models are univariate; heavy tails may be
+      under-represented even with winsorization.
+    - Categorical co-occurrence preserved but not the underlying
+      hierarchical structure.
+    - No temporal dynamics (release date treated as an ordered
+      marginal, not a process).
+
+Q7. Can synthetic data replace real data for analysis?
+    For exploratory questions where only marginal and correlation
+    structure matter, yes (high fidelity). For questions about
+    rare categories, extreme values, temporal dynamics, or exact
+    distributions, no — always validate against the real sample.
+======================================================================

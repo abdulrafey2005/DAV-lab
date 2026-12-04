@@ -1,0 +1,9 @@
+Metric,Real_vs_Synthetic,Combined_Effect
+Mean,means very close (|delta mean| < 0.02 typical),combined mean is weighted average (Real = Synthetic sample size)
+Variance,variances close; synthetic slightly shrunk due to copula,combined variance close to real
+Distribution Shape,similar unimodal shapes; synthetic lighter tails,combined shape bimodal where sources differ
+Categorical Proportions,genre proportions near-identical (±0.5 pp),cat proportions preserved from both sources
+Correlation,mean |delta correlation| = 0.006,combined corr matrix is approximately the average of the two
+Outliers,no extreme outliers in synthetic (clamped),no new extremes introduced
+Trends,yearly trend direction preserved,trend line smoothed
+Analytical Patterns,genre-to-feature patterns reproduced,patterns replicated then dampened

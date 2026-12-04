@@ -1,0 +1,8 @@
+KEY FINDINGS — Real
+============================================================
+1) Most common genre: edm (6043 rows, 18.4%)  [see genre_bar_donut.png]
+2) Most danceable genre: rap (mean=0.718)  [see bivar_danceability_vs_playlist_genre.png]
+3) Most energetic genre: edm (mean=0.802)  [see corr_heatmap.png]
+4) energy–loudness Pearson r = 0.677 (p=0.00e+00)  [see bivar_loudness_vs_energy.png]
+5) danceability–valence Pearson r = 0.331 (p=0.00e+00)  [see corr_heatmap.png]
+6) One-way ANOVA danceability by genre: F = 1560.20, p = 0.00e+00  [see bivar_danceability_vs_playlist_genre.png]

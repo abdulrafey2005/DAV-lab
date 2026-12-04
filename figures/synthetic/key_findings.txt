@@ -1,0 +1,8 @@
+KEY FINDINGS — Synthetic
+============================================================
+1) Most common genre: latin (6882 rows, 21.0%)  [see genre_bar_donut.png]
+2) Most danceable genre: r&b (mean=0.658)  [see bivar_danceability_vs_playlist_genre.png]
+3) Most energetic genre: edm (mean=0.723)  [see corr_heatmap.png]
+4) energy–loudness Pearson r = 0.669 (p=0.00e+00)  [see bivar_loudness_vs_energy.png]
+5) danceability–valence Pearson r = 0.328 (p=0.00e+00)  [see corr_heatmap.png]
+6) One-way ANOVA danceability by genre: F = 3.20, p = 6.89e-03  [see bivar_danceability_vs_playlist_genre.png]

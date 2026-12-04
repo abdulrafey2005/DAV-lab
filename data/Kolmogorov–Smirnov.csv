@@ -1,0 +1,12 @@
+Feature,KS_Statistic,P_Value
+track_popularity,0.0654,1.9924E-61
+danceability,0.0486,4.1099E-34
+energy,0.0585,3.3857E-49
+loudness,0.0737,5.1316E-78
+speechiness,0.1979,0
+acousticness,0.2083,0
+instrumentalness,0.3566,0
+liveness,0.1789,0
+valence,0.0341,5.2695E-17
+tempo,0.0892,4.5427E-114
+duration_ms,0.0583,6.0759E-49
