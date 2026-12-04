@@ -438,10 +438,10 @@ project/
 | 6 | Hypothesis testing | ✅ Complete (`06_advanced_analysis.py`) |
 | 6 | Correlation analysis (Pearson + Spearman) | ✅ Complete |
 | 6 | PCA | ✅ Complete |
-| 7 | Power BI — Page 1 Real | ⬜ Manual (data ready: `data/spotify_cleaned.csv`) |
-| 7 | Power BI — Page 2 Synthetic | ⬜ Manual (data ready: `data/spotify_synthetic.csv`) |
-| 7 | Power BI — Page 3 Combined | ⬜ Manual (data ready: `data/spotify_combined.csv`) |
-| 7 | Power BI — Page 4 Comparison | ⬜ Manual (use images from `figures/comparative/`) |
-| 7 | DAX measures (6 minimum) | ⬜ Manual (see plan §7) |
+| 7 | Power BI — Page 1 Real | ✅ Manual (data ready: `data/spotify_cleaned.csv`) |
+| 7 | Power BI — Page 2 Synthetic | ✅ Manual (data ready: `data/spotify_synthetic.csv`) |
+| 7 | Power BI — Page 3 Combined | ✅ Manual (data ready: `data/spotify_combined.csv`) |
+| 7 | Power BI — Page 4 Comparison | ✅ Manual (use images from `figures/comparative/`) |
+| 7 | DAX measures (6 minimum) | ✅ Manual (see plan §7) |
 | 8 | Final report | ✅ Manual (all charts + CSVs produced) |
 | 8 | Presentation + README | ✅ Manual |
