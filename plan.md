@@ -229,20 +229,7 @@
 ### Tasks
 1. **Comparison table**: mean, median, std, min, max for every important numerical variable × {Real, Synthetic, Combined}
 
-2. **Summary matrix table** (rows = metric, columns = comparison):
-
-| Metric | Real vs Synthetic | Combined Effect |
-|---|---|---|
-| Mean | ... | ... |
-| Variance | ... | ... |
-| Distribution Shape | ... | ... |
-| Categorical Proportions | ... | ... |
-| Correlation | ... | ... |
-| Outliers | ... | ... |
-| Trends | ... | ... |
-| Analytical Patterns | ... | ... |
-
-3. **Written answers** to these questions:
+2. **Written answers** to these questions:
    - How similar are real and synthetic data?
    - Which numerical column differs most? Which categorical column matches best?
    - Are correlations and trends preserved?
@@ -251,7 +238,7 @@
    - Limitations of Gaussian Copula method
    - Can synthetic data replace real data for analysis?
 
-4. **Python charts** (save to `figures/comparative/`):
+3. **Python charts** (save to `figures/comparative/`):
    - Three-way distribution plot (overlapping KDE for Real, Synthetic, Combined)
    - Mean/median/std bar charts per scenario
    - Comparative box plots
