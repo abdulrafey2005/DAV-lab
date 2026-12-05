@@ -368,7 +368,7 @@ Mean_Valence_By_Source = CALCULATE(AVERAGE(spotify[valence]), ALLEXCEPT(spotify,
 ## Execution Order & File Structure
 
 ```
-project/
+DAV Lab/
 ├── data/
 │   ├── spotify_original.csv        ← untouched download
 │   ├── spotify_cleaned.csv         ← Part 1 output
@@ -387,13 +387,15 @@ project/
 │   ├── synthetic/
 │   ├── combined/
 │   └── comparative/
-├── powerbi/
-│   ├── spotify_analysis.pbix
-│   └── powerbi_export.pdf
+├── Dashboard/
+│   ├── Live_Dashboard.pbix
+│   └── Live_Dashboard.pdf
 ├── report/
-│   └── final_report.pdf
+│   └── final_report.docx
 ├── presentation/
 │   └── presentation.pptx
+├──requirements.txt
+├──plan.md
 └── README.md
 ```
 
