@@ -111,7 +111,7 @@
    - Verify no invalid values: danceability/energy/etc. in [0,1], tempo > 0, duration_ms > 0, track_popularity in [0,100]
    - Clamp any boundary violations
 
-6. **Methodology write-up** (Markdown cell in notebook)
+6. **Methodology write-up**
    - Method chosen + reason
    - How numerical columns generated (marginal distribution fitting)
    - How categorical columns generated (frequency-based with copula dependency)
